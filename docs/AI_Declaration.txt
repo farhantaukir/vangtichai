@@ -1,0 +1,63 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: Farhan Taukir Rafin
+Student ID: 22299207
+Assignment: VangtiChai
+Date: 5/07/2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[ ] ChatGPT
+[X] GitHub Copilot
+[ ] Google Gemini
+[X] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[X] Learning/understanding concepts
+[X] Debugging my code
+[X] Generating code snippets
+[X] Writing text content
+[X] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+I declare that AI tools were used in the development of this assignment in the following capacity:
+
+**Claude (Anthropic)** was used as a development assistant throughout the project. Specifically, it was used to generate the initial Flutter implementation of `lib/main.dart`, produce the `pubspec.yaml` configuration.
+
+**GitHub Copilot** was used inside Visual Studio Code to apply targeted fixes to the Android build configuration (`build.gradle`), replace the default widget test, and create the unit test file.
+
+All AI-generated code was reviewed, understood, and verified by me before inclusion in the submission. I take full responsibility for the final submitted work and am able to explain every part of the codebase.
+
+This declaration is made in the interest of academic transparency and in accordance with BRAC University's guidelines on the ethical use of AI tools in academic work.
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+
+File: main.dart         Section: vangtichai/lib
+File: pubspec.yaml Section: vangtichai
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: Farhan
+Date: 05/07/2026

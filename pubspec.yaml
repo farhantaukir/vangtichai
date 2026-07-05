@@ -1,0 +1,23 @@
+name: vangtichai
+description: CSE 489 Assignment 1 — Change calculator using Taka notes.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # No third-party packages needed — assignment solved with Flutter's stdlib only.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # If you add custom fonts or assets later, declare them here.
+  # assets:
+  #   - assets/images/
